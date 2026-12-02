@@ -1,4 +1,4 @@
-## Interface: 110207, 120000, 120001, 120100, 120105
+## Interface: 110207, 120000, 120001, 120100, 120105, 120107
 ## X-Interface: 110207, 120000, 120001, 120100, 120105
 ## Title: SpeakStone Narration - Legion Voices
 ## IconTexture: Interface\AddOns\SpeakStone_Main\cs_icon.tga
