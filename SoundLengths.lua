@@ -5332,6 +5332,7 @@ SpeakStoneSoundLengths_Pack_Legion = {
     ["44181_description.ogg"] = 25.65,
     ["44182_completion.ogg"] = 32.00,
     ["44182_description.ogg"] = 28.68,
+    ["44183_completion.ogg"] = 25.35,
     ["44183_description.ogg"] = 21.91,
     ["44184_completion.ogg"] = 27.53,
     ["44184_description.ogg"] = 22.08,
