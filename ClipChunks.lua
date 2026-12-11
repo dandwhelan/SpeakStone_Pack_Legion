@@ -2584,6 +2584,7 @@ local C = {
 ["50230_description"]="1402",
 ["50231_description"]="1244",
 ["50232_description"]="1002,2165",
+["50239_description_npc126332"]="1254",
 ["50242_description"]="1262",
 ["50247_description"]="1438",
 ["50254_description"]="1428",
@@ -2681,6 +2682,7 @@ local C = {
 ["94850_description"]="1206",
 ["9487_description"]="1251",
 ["9603_description"]="1283,2254",
+["9603_description_npc17553"]="599,1577,2700",
 ["9621_completion"]="913",
 ["9621_description"]="1358,2835",
 }
