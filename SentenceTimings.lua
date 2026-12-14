@@ -5674,6 +5674,7 @@ local T = {
 ["48277_description"]="59,108",
 ["48278_description"]="52,85,110",
 ["48280_description"]="77",
+["48303_description"]="44",
 ["48318_completion"]="38",
 ["48323_completion"]="37",
 ["48337_completion"]="40",
