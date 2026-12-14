@@ -1138,7 +1138,6 @@ local C = {
 ["41733_description"]="1210",
 ["41734_description"]="381",
 ["41736_description"]="499",
-["41738_description"]="731",
 ["41740_description"]="1383,2086",
 ["41741_completion"]="1107",
 ["41742_description"]="919",
