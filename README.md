@@ -1,79 +1,79 @@
-# SpeakStone voice pack: Legion
+# SpeakStone Legion: World of Warcraft quest voiceover pack
 
-Legion quests, voiced for SpeakStone, with voices similar to the in-game characters. For World of Warcraft (retail).
+**[Download on CurseForge](https://www.curseforge.com/wow/addons/speakstone-legion-quest-pack)** · [SpeakStone, the addon it needs](https://github.com/dandwhelan/SpeakStone_Main) · [All voice packs](https://speakstone.beanw.co.uk/addons)
 
-Unofficial; not affiliated with Blizzard Entertainment.
+**Hear the quests while you play.** Prophet Velen, Odyn and many more speak their quest text in voices similar to the in-game characters. This is a free voice pack for [SpeakStone](https://github.com/dandwhelan/SpeakStone_Main), the free addon that plays it.
 
-Website: https://speakstone.beanw.co.uk
+*Unofficial; not affiliated with Blizzard Entertainment.*
 
-**This pack is audio only and needs [SpeakStone](https://github.com/dandwhelan/SpeakStone_Main).** On its own it does nothing.
+![Legion quest voices](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/images/packs/legion_1.jpg)
 
-![Welcome tutorial](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/01_welcome_tutorial.png)
+## What is in it
 
-## What it does
+- **8,000+ quest lines** from 3,300+ quests: the offer, the reminder and the thank you
+- **810 characters** with something to say
+- **27 hours** of listening
+- **One character, one voice:** the same in quests, greetings and books
+- **Free,** like the addon
 
-SpeakStone reads World of Warcraft out loud. Open a quest, talk to an NPC or read a book, and you hear it in a voice
-similar to the in-game character who says it, not one generic narrator. The same NPC keeps the same voice in their
-quests, their greetings and their books. This pack holds the lines for: **Legion quests**.
+## Read along while it speaks
 
-- **Choose how it reads:** full narration, story only or manual; a compact speech bar, subtitles or audio only; a
-  portrait or a moving 3D head of the speaker.
-- **Walk away and keep listening:** the speech bar carries on after you leave the NPC, and the next line waits its turn.
-- **Read-along:** the words being spoken are highlighted as the voice reads them. **Pause and Resume** pick up from where you stopped.
-- **Controller and TV support**, **Dialogue UI support**, **dyslexia-friendly fonts** and three themes.
-- **The SpeakStone Guide:** browse and play every voiced quest, greeting and book in game.
+- The voice starts by itself when you open the quest
+- Each word lights up as you hear it
+- Walk on: the voice carries on, and the next line waits its turn
 
-| | |
+![Odyn speaks](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/images/packs/legion_2.jpg)
+
+## Where you will hear it
+
+Artifact weapons, Suramar, Highmountain, Stormheim, Azsuna, Val'sharah, Krokuun, Druid Campaign, Mage Campaign, Demon Hunter Campaign, and more.
+
+With Khadgar, Thalyssra, Prophet Velen, Odyn, Turalyon and many more.
+
+![Where you will hear it](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/images/packs/legion_3.jpg)
+
+---
+
+## How to install
+
+1. Install [SpeakStone](https://github.com/dandwhelan/SpeakStone_Main). It is the player and holds no audio.
+2. Install this pack.
+3. Start the game and talk to someone.
+
+![Two add-ons, and you are done](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/images/packs/legion_4.jpg)
+
+**On its own this pack does nothing.** It is audio only and needs SpeakStone. Keep the addon and the packs on their newest releases.
+
+This pack is for retail World of Warcraft. WoW Forever has [its own addon](https://github.com/dandwhelan/SpeakStone_Forever_Main) and its own packs.
+
+## Make it yours
+
+Fifteen looks for the speech bar, any size, and easy-reading fonts. You choose them in SpeakStone's settings.
+
+![Fifteen new looks](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/images/packs/03_fifteen_looks.jpg)
+
+## Watch
+
+- [How it works](https://www.youtube.com/watch?v=IhsI_iZUjh4)
+- [Meet some of the voices](https://www.youtube.com/watch?v=g8ZfElkFi2U)
+- [Make it yours](https://www.youtube.com/watch?v=x5Bv2TxxFHI)
+
+## More free packs
+
+| What | Packs |
 |---|---|
-| ![Welcome tutorial](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/01_welcome_tutorial.png) | ![Controller and TV support](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/02_controller_and_tv.png) |
-| Welcome tutorial | Controller and TV support |
-| ![Choose how it reads](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/03_choose_how_it_reads.png) | ![Dialogue UI support](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/04_dialogue_ui.png) |
-| Choose how it reads | Dialogue UI support |
-| ![Walk away, keep listening](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/06_walk_away_keep_listening.png) | ![Read-along highlighting](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/07_read_along.png) |
-| Walk away, keep listening | Read-along highlighting |
-| ![The SpeakStone Guide](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/08_guide.png) | ![Dyslexia-friendly fonts and themes](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/09_reading_fonts.png) |
-| The SpeakStone Guide | Dyslexia-friendly fonts and themes |
-| ![Help fill the gaps](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/05_help_fill_the_gaps.png) | ![The SpeakStone website](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/12_website.png) |
-| Help fill the gaps | The SpeakStone website |
-| ![SpeakStone Worker setup](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/13_worker_setup.png) | ![The Worker at work](https://raw.githubusercontent.com/dandwhelan/SpeakStone_Main/main/docs/screenshots/14_worker_board.png) |
-| SpeakStone Worker setup | The Worker at work |
+| Quests | [Classic Part 1](https://github.com/dandwhelan/SpeakStone_Pack_Classic_Part1), [Classic Part 2](https://github.com/dandwhelan/SpeakStone_Pack_Classic_Part2), [The Burning Crusade](https://github.com/dandwhelan/SpeakStone_Pack_TheBurningCrusade), [Wrath of the Lich King](https://github.com/dandwhelan/SpeakStone_Pack_WrathoftheLichKing), [Cataclysm Part 1](https://github.com/dandwhelan/SpeakStone_Pack_Cataclysm_Part1), [Cataclysm Part 2](https://github.com/dandwhelan/SpeakStone_Pack_Cataclysm_Part2), [Mists of Pandaria](https://github.com/dandwhelan/SpeakStone_Pack_MistsofPandaria), [Warlords of Draenor](https://github.com/dandwhelan/SpeakStone_Pack_WarlordsofDraenor), [Battle for Azeroth](https://github.com/dandwhelan/SpeakStone_Pack_BattleforAzeroth), [Shadowlands](https://github.com/dandwhelan/SpeakStone_Pack_Shadowlands), [Dragonflight](https://github.com/dandwhelan/SpeakStone_Pack_Dragonflight), [The War Within](https://github.com/dandwhelan/SpeakStone_Pack_TheWarWithin), [Midnight](https://github.com/dandwhelan/SpeakStone_Pack_Midnight) |
+| Greetings and books | [Chatter Part 1](https://github.com/dandwhelan/SpeakStone_Pack_Chatter_Part1), [Chatter Part 2](https://github.com/dandwhelan/SpeakStone_Pack_Chatter_Part2), [Chatter Part 3](https://github.com/dandwhelan/SpeakStone_Pack_Chatter_Part3) |
+| Zone, dungeon and boss stories | [Lore Voices](https://github.com/dandwhelan/SpeakStone_Pack_Lore) |
 
-## How it works
+## Something not right?
 
-1. **[SpeakStone](https://github.com/dandwhelan/SpeakStone_Main) is the player.** It holds the code, the settings, the Guide and the text, but no audio.
-2. **The voice packs hold the audio** (one per expansion, plus Chatter Part 1 and 2 for greetings and books). When the game loads, this pack registers its lines with the base
-   add-on. A line whose pack is missing is simply silent.
-3. **When a quest, greeting or book opens**, SpeakStone looks the line up and plays it if a pack has it. Long lines are
-   stored in parts of about 10 to 15 seconds, cut in natural pauses, so Pause and Resume carry on from where you stopped.
-4. **Lines with no voice yet are saved as you play.** Export them from the minimap button (right-click) and paste them
-   on the [website](https://speakstone.beanw.co.uk), or let the free SpeakStone Worker app send them. New lines are
-   usually voiced by the next day and arrive in the packs with their next update.
+1. **Nothing plays:** check that SpeakStone is installed and turned on, then open its Journal and look at Packs. A missing pack is red.
+2. **A line sounds wrong:** type `/ss report` while it plays.
+3. **Still stuck:** [the SpeakStone website](https://speakstone.beanw.co.uk/)
 
-Full details, commands and the rest of the screenshots: [SpeakStone README](https://github.com/dandwhelan/SpeakStone_Main#readme).
+---
 
-## Install
+The pictures show SpeakStone's own windows, drawn outside the game, some over the game's loading screen paintings.
 
-1. [SpeakStone](https://github.com/dandwhelan/SpeakStone_Main) (the base add-on, required).
-2. The packs for the content you play. Install both Chatter parts: without them nearly every greeting and book is silent.
-
-The tutorial and the Guide's Voice packs tab list any pack you are missing.
-
-## The other packs
-
-- [Classic, Part 1](https://github.com/dandwhelan/SpeakStone_Pack_Classic_Part1)
-- [Classic, Part 2](https://github.com/dandwhelan/SpeakStone_Pack_Classic_Part2)
-- [The Burning Crusade](https://github.com/dandwhelan/SpeakStone_Pack_TheBurningCrusade)
-- [Wrath of the Lich King](https://github.com/dandwhelan/SpeakStone_Pack_WrathoftheLichKing)
-- [Cataclysm, Part 1](https://github.com/dandwhelan/SpeakStone_Pack_Cataclysm_Part1)
-- [Cataclysm, Part 2](https://github.com/dandwhelan/SpeakStone_Pack_Cataclysm_Part2)
-- [Mists of Pandaria](https://github.com/dandwhelan/SpeakStone_Pack_MistsofPandaria)
-- [Warlords of Draenor](https://github.com/dandwhelan/SpeakStone_Pack_WarlordsofDraenor)
-- [Battle for Azeroth](https://github.com/dandwhelan/SpeakStone_Pack_BattleforAzeroth)
-- [Shadowlands](https://github.com/dandwhelan/SpeakStone_Pack_Shadowlands)
-- [Dragonflight](https://github.com/dandwhelan/SpeakStone_Pack_Dragonflight)
-- [The War Within](https://github.com/dandwhelan/SpeakStone_Pack_TheWarWithin)
-- [Midnight](https://github.com/dandwhelan/SpeakStone_Pack_Midnight)
-- [Chatter, Part 1](https://github.com/dandwhelan/SpeakStone_Pack_Chatter_Part1)
-- [Chatter, Part 2](https://github.com/dandwhelan/SpeakStone_Pack_Chatter_Part2)
-
-Unofficial; not affiliated with Blizzard Entertainment.
+World of Warcraft and its characters, text and art belong to Blizzard Entertainment. SpeakStone is unofficial; not affiliated with Blizzard Entertainment.
